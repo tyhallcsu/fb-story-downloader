@@ -1,3 +1,5 @@
+![Story Downloader — Facebook + Instagram   /   Userscript](guide.svg)
+
 <div align="center">
 
 <img src="icon.svg" width="72" height="72" alt="">
@@ -15,6 +17,14 @@
 ---
 
 A bulk-download fork of [oscar370's **Story Downloader**](https://greasyfork.org/scripts/507431) (GPL3). Every bit of the original single-slide behavior is preserved — this just adds a second **"⬇ ALL"** button that grabs the whole reel.
+
+## Check a saved story
+
+[Install](#install) · [Source](story-downloader-bulk.user.js) · [Changes](CHANGELOG.md)
+
+Use a short story you own with one photo and one video. Compare the saved files with the original slides. Check that the video plays and the photo opens, then look for duplicates before retrying an incomplete save.
+
+If only one platform fails, include the browser, userscript manager, script version and affected media type in your report. Omit handles, private stories and signed media links.
 
 ## Install
 
